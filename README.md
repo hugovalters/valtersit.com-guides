@@ -3,7 +3,7 @@
 > Cybersecurity, homelab & DevOps guides by [Valters IT Hub](https://www.valtersit.com).
 > Full articles with examples, diagrams and configs: **[valtersit.com](https://www.valtersit.com)**
 
-*295 guides · last updated 2026-12-27*
+*297 guides · last updated 2026-12-27*
 
 ---
 
@@ -41,7 +41,7 @@
 - [Kustomize vs Helm: When Patches Beat Templates](kubernetes/kustomize-vs-helm-when-patches-beat-templates.md) · [↗ valtersit.com](https://www.valtersit.com/guides/kubernetes/kustomize-vs-helm-when-patches-beat-templates/)
 - [Pod Disruption Budgets: Keeping Services Alive During Maintenance](kubernetes/pod-disruption-budgets-keeping-services-alive-during-maintenance.md) · [↗ valtersit.com](https://www.valtersit.com/guides/kubernetes/pod-disruption-budgets-keeping-services-alive-during-maintenance/)
 - [Rancher: Taming the Multi-Cluster Zoo Without Losing Your Mind](kubernetes/rancher-taming-the-multicluster-zoo-without-losing-your-mind.md) · [↗ valtersit.com](https://www.valtersit.com/guides/kubernetes/rancher-taming-the-multicluster-zoo-without-losing-your-mind/)
-- [The .env Delusion: Docker Env Vars Leak Secrets](kubernetes/The-env-Delusion- Why-Your-Docker-Environment-Variables-are-Leaking-Secrets.md) · [↗ valtersit.com](https://www.valtersit.com/guides/kubernetes/The-env-Delusion- Why-Your-Docker-Environment-Variables-are-Leaking-Secrets/)
+- [The .env Delusion: Docker Env Vars Leak Secrets](kubernetes/The-env-Delusion-Why-Your-Docker-Environment-Variables-are-Leaking-Secrets.md) · [↗ valtersit.com](https://www.valtersit.com/guides/kubernetes/The-env-Delusion-Why-Your-Docker-Environment-Variables-are-Leaking-Secrets/)
 - [What Is Rancher? The DevOps Superpower You Need](kubernetes/rancher-devops.md) · [↗ valtersit.com](https://www.valtersit.com/guides/kubernetes/rancher-devops/)
 
 ## 🦊 GitLab CI/CD
@@ -50,7 +50,7 @@
 - [Beyond .env: Managing Production Secrets Without Getting Hacked](gitlab/Beyond_env-Managing_Production_Secrets_Without_Getting_Hacked.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/Beyond_env-Managing_Production_Secrets_Without_Getting_Hacked/)
 - [CI/CD Observability: DORA Metrics That Actually Matter](gitlab/CI-CD_Observability-Stop_Guessing_and_Start_Measuring_with_DORA.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/CI-CD_Observability-Stop_Guessing_and_Start_Measuring_with_DORA/)
 - [Container Vulnerability Scanning: Your Base Image Is a Minefield](gitlab/Container_Vulnerability_Scanning-Why_Your_Base_Image_is_a_Security_Minefield.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/Container_Vulnerability_Scanning-Why_Your_Base_Image_is_a_Security_Minefield/)
-- [GitHub Actions: Secure Your Copied Pipeline Code](gitlab/GitHub-Actions-Your-Pipeline-is-Only-as-Secure as-the-Random-Code-You-Copied.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/GitHub-Actions-Your-Pipeline-is-Only-as-Secure as-the-Random-Code-You-Copied/)
+- [GitHub Actions: Secure Your Copied Pipeline Code](gitlab/GitHub-Actions-Your-Pipeline-is-Only-as-Secure-as-the-Random-Code-You-Copied.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/GitHub-Actions-Your-Pipeline-is-Only-as-Secure-as-the-Random-Code-You-Copied/)
 - [GitLab CI/CD Pipeline Optimization: Cut Build Times 60%](gitlab/gitlab-cicd-pipeline-optimization-cut-build-times-60.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/gitlab-cicd-pipeline-optimization-cut-build-times-60/)
 - [GitLab Container Registry Cleanup: Stop Running Out of Disk Space](gitlab/gitlab-container-registry-cleanup-stop-running-out-of-disk-space.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/gitlab-container-registry-cleanup-stop-running-out-of-disk-space/)
 - [GitLab Container Registry: Automated Cleanup and Retention](gitlab/gitlab-container-registry-automated-cleanup-and-retention.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/gitlab-container-registry-automated-cleanup-and-retention/)
@@ -61,7 +61,7 @@
 - [Jenkins: The Industry Standard for Technical Debt](gitlab/Jenkins-The_Industry_Standard_for_Technical_Debt.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/Jenkins-The_Industry_Standard_for_Technical_Debt/)
 - [Self-Hosted CI Runners: Security vs. Performance](gitlab/Self-Hosted_CI_Runners-Security_vs_Performance_in_the_Private_Cloud.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/Self-Hosted_CI_Runners-Security_vs_Performance_in_the_Private_Cloud/)
 - [Stop Paying for GitHub Actions: The Ultimate GitLab Self-Hosted Runner Migration Guide](gitlab/github-to-gitlab-migration.md) · [↗ valtersit.com](https://www.valtersit.com/stop-paying-for-github-actions-gitlab-self-hosted-runner-migration/)
-- [Terraform State: One Corrupted File to Bring Down Your Cloud](gitlab/Terraform_State-One_Corrupted_File_to_Bring_Down_Your_Entire _Cloud.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/Terraform_State-One_Corrupted_File_to_Bring_Down_Your_Entire _Cloud/)
+- [Terraform State: One Corrupted File to Bring Down Your Cloud](gitlab/Terraform_State-One_Corrupted_File_to_Bring_Down_Your_Entire_Cloud.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/Terraform_State-One_Corrupted_File_to_Bring_Down_Your_Entire_Cloud/)
 - [The Automated Testing Illusion: Why 100% Code Coverage is a Lie](gitlab/The_Automated_Testing_Illusion-Why_100_Code_Coverage_is_a_Lie.md) · [↗ valtersit.com](https://www.valtersit.com/guides/gitlab/The_Automated_Testing_Illusion-Why_100_Code_Coverage_is_a_Lie/)
 
 ## ⚙️  Automation
@@ -112,7 +112,7 @@
 - [SaaS Hosting Panels: RunCloud, Forge, and Ploi Security](hosting/the-saas-hosting-revolution-why-runcloud-forge-and-ploi-are-winning.md) · [↗ valtersit.com](https://www.valtersit.com/guides/hosting/the-saas-hosting-revolution-why-runcloud-forge-and-ploi-are-winning/)
 - [Self-Hosted CDN with Nginx and GeoDNS](hosting/self-hosted-cdn-with-nginx-and-geodns.md) · [↗ valtersit.com](https://www.valtersit.com/guides/hosting/self-hosted-cdn-with-nginx-and-geodns/)
 - [Self-Hosted Email with Postfix and Dovecot: Honest Sysadmin's Guide](hosting/self-hosted-email-with-postfix-and-dovecot-honest-sysadmin.md) · [↗ valtersit.com](https://www.valtersit.com/guides/hosting/self-hosted-email-with-postfix-and-dovecot-honest-sysadmin/)
-- [Softaculous & One-Click Installers: Compromise Fast Track](hosting/Softaculous_One-Click Installers-A_Fast_Track_to_a_Compromised_Server.md) · [↗ valtersit.com](https://www.valtersit.com/guides/hosting/Softaculous_One-Click Installers-A_Fast_Track_to_a_Compromised_Server/)
+- [Softaculous & One-Click Installers: Compromise Fast Track](hosting/Softaculous_One-Click-Installers-A_Fast_Track_to_a_Compromised_Server.md) · [↗ valtersit.com](https://www.valtersit.com/guides/hosting/Softaculous_One-Click-Installers-A_Fast_Track_to_a_Compromised_Server/)
 - [Stop Paying for Plesk: Migrate to ISPConfig](hosting/Plesk-to-ISPConfig-Migration-Guide.md) · [↗ valtersit.com](https://www.valtersit.com/guides/hosting/Plesk-to-ISPConfig-Migration-Guide/)
 - [The cPanel Monopoly: How Private Equity Killed Hosting](hosting/The-cPanel-Monopoly-How-Private-Equity-Killed-the-Web-Hosting-Industry.md) · [↗ valtersit.com](https://www.valtersit.com/guides/hosting/The-cPanel-Monopoly-How-Private-Equity-Killed-the-Web-Hosting-Industry/)
 - [WHMCS in 2025: Ultimate Hosting Automation Guide](hosting/whmcs-automation-2025.md) · [↗ valtersit.com](https://www.valtersit.com/guides/hosting/whmcs-automation-2025/)
@@ -127,7 +127,7 @@
 - [BIRD 2.x Anycast and Deterministic BGP Failover](networking/bird-2x-anycast-and-deterministic-bgp-failover.md) · [↗ valtersit.com](https://www.valtersit.com/guides/networking/bird-2x-anycast-and-deterministic-bgp-failover/)
 - [BIRD 2.x Anycast and Failover for Advanced Setups](networking/bird-2x-anycast-and-failover-for-advanced-setups.md) · [↗ valtersit.com](https://www.valtersit.com/guides/networking/bird-2x-anycast-and-failover-for-advanced-setups/)
 - [Cloudflare Tunnel: Exposing Internal Services Without Ports](networking/cloudflare-tunnel-exposing-internal-services-without-ports.md) · [↗ valtersit.com](https://www.valtersit.com/guides/networking/cloudflare-tunnel-exposing-internal-services-without-ports/)
-- [DNS Leaks: The Silent Privacy Killer in Your VPN](networking/DNS_Leaks-The_Silent_Privacy_Killer_in_Your -Secure-VPN.md) · [↗ valtersit.com](https://www.valtersit.com/guides/networking/DNS_Leaks-The_Silent_Privacy_Killer_in_Your -Secure-VPN/)
+- [DNS Leaks: The Silent Privacy Killer in Your VPN](networking/DNS_Leaks-The_Silent_Privacy_Killer_in_Your-Secure-VPN.md) · [↗ valtersit.com](https://www.valtersit.com/guides/networking/DNS_Leaks-The_Silent_Privacy_Killer_in_Your-Secure-VPN/)
 - [Deploying Encrypted DNS Internally: DoH and DoT Guide](networking/deploying-encrypted-dns-internally-doh-and-dot-guide.md) · [↗ valtersit.com](https://www.valtersit.com/guides/networking/deploying-encrypted-dns-internally-doh-and-dot-guide/)
 - [Dual-WAN Failover: Because 'My Internet is Down' is Not an Option](networking/Dual-WAN-Failover-Because_My_Internet_is_Down_is_Not_an_Option.md) · [↗ valtersit.com](https://www.valtersit.com/guides/networking/Dual-WAN-Failover-Because_My_Internet_is_Down_is_Not_an_Option/)
 - [Firewall 101: The 'Drop Everything by Default' Manifesto](networking/Firewall_101-The_Drop_Everything_by_Default_Manifesto.md) · [↗ valtersit.com](https://www.valtersit.com/guides/networking/Firewall_101-The_Drop_Everything_by_Default_Manifesto/)
@@ -262,6 +262,7 @@
 ## Homelab
 
 - [Automated Home Lab Provisioning: Packer, Terraform, Ansible](homelab/automated-home-lab-provisioning-packer-terraform-ansible.md) · [↗ valtersit.com](https://www.valtersit.com/guides/homelab/automated-home-lab-provisioning-packer-terraform-ansible/)
+- [Automated Home Lab: Packer, Terraform, Ansible End-to-End](homelab/automated-home-lab-packer-terraform-ansible-end-to-end.md) · [↗ valtersit.com](https://www.valtersit.com/guides/homelab/automated-home-lab-packer-terraform-ansible-end-to-end/)
 - [Home DNS with Pi-hole and Unbound: Ad Blocking + Recursion](homelab/home-dns-with-pi-hole-and-unbound-ad-blocking-recursion.md) · [↗ valtersit.com](https://www.valtersit.com/guides/homelab/home-dns-with-pi-hole-and-unbound-ad-blocking-recursion/)
 - [IPMI and iDRAC: Remote Server Management Without Physical Access](homelab/ipmi-and-idrac-remote-server-management-without-physical-access.md) · [↗ valtersit.com](https://www.valtersit.com/guides/homelab/ipmi-and-idrac-remote-server-management-without-physical-access/)
 - [Proxmox Home Cluster on N100 and N305: Reality Check](homelab/proxmox-home-cluster-on-n100-and-n305-reality-check.md) · [↗ valtersit.com](https://www.valtersit.com/guides/homelab/proxmox-home-cluster-on-n100-and-n305-reality-check/)
@@ -292,6 +293,7 @@
 
 - [Automate CISA KEV Monitoring: Real-Time Alerts When Your Vendor Stack Enters the Known Exploited Vulnerabilities Catalog](api/valtersit-cve-api-cisa-kev-compliance-monitoring-automation.md) · [↗ valtersit.com](https://www.valtersit.com/guides/api/valtersit-cve-api-cisa-kev-compliance-monitoring-automation/)
 - [Build a CVE Alert System in Python: Slack, Email, and Webhook Notifications for New Critical Vulnerabilities](api/valtersit-cve-alert-pipeline-slack-email-webhook-python.md) · [↗ valtersit.com](https://www.valtersit.com/guides/api/valtersit-cve-alert-pipeline-slack-email-webhook-python/)
+- [Building a Network Threat Intelligence Pipeline with Python and ValtersIT API](api/building-a-network-threat-intelligence-pipeline-with-python-and-valtersit-api.md) · [↗ valtersit.com](https://www.valtersit.com/guides/api/building-a-network-threat-intelligence-pipeline-with-python-and-valtersit-api/)
 - [Building a SOC Triage Tool with ValtersIT API and FastAPI](api/building-a-soc-triage-tool-with-valtersit-api-and-fastapi.md) · [↗ valtersit.com](https://www.valtersit.com/guides/api/building-a-soc-triage-tool-with-valtersit-api-and-fastapi/)
 - [CVE Lifecycle Monitoring: Alerting When Patch Status or PoC Data Changes](api/cve-lifecycle-monitoring-alerting-when-patch-status-or-poc-data-changes.md) · [↗ valtersit.com](https://www.valtersit.com/guides/api/cve-lifecycle-monitoring-alerting-when-patch-status-or-poc-data-changes/)
 - [CVE Prioritization with EPSS: Stop Patching Everything, Start Patching What Attackers Will Actually Exploit](api/valtersit-cve-epss-prioritization-patch-what-attackers-exploit.md) · [↗ valtersit.com](https://www.valtersit.com/guides/api/valtersit-cve-epss-prioritization-patch-what-attackers-exploit/)
