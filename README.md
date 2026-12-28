@@ -3,7 +3,7 @@
 > Cybersecurity, homelab & DevOps guides by [Valters IT Hub](https://www.valtersit.com).
 > Full articles with examples, diagrams and configs: **[valtersit.com](https://www.valtersit.com)**
 
-*297 guides · last updated 2026-12-27*
+*298 guides · last updated 2026-12-28*
 
 ---
 
@@ -358,6 +358,7 @@
 - [Ceph Standalone: RADOS, RBD, CephFS Without Proxmox](storage/ceph-standalone-rados-rbd-cephfs-without-proxmox.md) · [↗ valtersit.com](https://www.valtersit.com/guides/storage/ceph-standalone-rados-rbd-cephfs-without-proxmox/)
 - [Ceph Standalone: RADOS, RBD, and CephFS Without Proxmox](storage/ceph-standalone-rados-rbd-and-cephfs-without-proxmox.md) · [↗ valtersit.com](https://www.valtersit.com/guides/storage/ceph-standalone-rados-rbd-and-cephfs-without-proxmox/)
 - [Longhorn vs Rook-Ceph: Kubernetes Storage Compared](storage/longhorn-vs-rook-ceph-kubernetes-storage-compared.md) · [↗ valtersit.com](https://www.valtersit.com/guides/storage/longhorn-vs-rook-ceph-kubernetes-storage-compared/)
+- [MinIO in Production: Distributed Mode, Erasure Coding, Lifecycle](storage/minio-in-production-distributed-mode-erasure-coding-lifecycle.md) · [↗ valtersit.com](https://www.valtersit.com/guides/storage/minio-in-production-distributed-mode-erasure-coding-lifecycle/)
 - [ZFS Tuning Deep Dive: ARC, L2ARC, SLOG, recordsize](storage/zfs-tuning-deep-dive-arc-l2arc-slog-recordsize.md) · [↗ valtersit.com](https://www.valtersit.com/guides/storage/zfs-tuning-deep-dive-arc-l2arc-slog-recordsize/)
 - [iSCSI Storage for Hypervisors: TrueNAS, LIO, Multipath](storage/iscsi-storage-for-hypervisors-truenas-lio-multipath.md) · [↗ valtersit.com](https://www.valtersit.com/guides/storage/iscsi-storage-for-hypervisors-truenas-lio-multipath/)
 
