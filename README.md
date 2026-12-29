@@ -3,7 +3,7 @@
 > Cybersecurity, homelab & DevOps guides by [Valters IT Hub](https://www.valtersit.com).
 > Full articles with examples, diagrams and configs: **[valtersit.com](https://www.valtersit.com)**
 
-*298 guides · last updated 2026-12-28*
+*299 guides · last updated 2026-12-29*
 
 ---
 
@@ -208,6 +208,7 @@
 - [The Open S3 Bucket Epidemic: Read the Manual](security/The-Open-S3-Bucket-Epidemic-Why-Reading-the-Manual-is-Apparently-Too-Hard.md) · [↗ valtersit.com](https://www.valtersit.com/guides/security/The-Open-S3-Bucket-Epidemic-Why-Reading-the-Manual-is-Apparently-Too-Hard/)
 - [Wazuh SIEM: A Threat Hunting Toolkit for People Who Hate SIEMs](security/wazuh-siem-a-threat-hunting-toolkit-for-people-who-hate-siems.md) · [↗ valtersit.com](https://www.valtersit.com/guides/security/wazuh-siem-a-threat-hunting-toolkit-for-people-who-hate-siems/)
 - [Wazuh SIEM: Deploy Open Source Threat Detection](security/wazuh-siem-deploy-open-source-threat-detection.md) · [↗ valtersit.com](https://www.valtersit.com/guides/security/wazuh-siem-deploy-open-source-threat-detection/)
+- [Wazuh SIEM: Deploying Open Source Threat Detection](security/wazuh-siem-deploying-open-source-threat-detection.md) · [↗ valtersit.com](https://www.valtersit.com/guides/security/wazuh-siem-deploying-open-source-threat-detection/)
 - [Wazuh SIEM: Open Source Threat Detection Deployment](security/wazuh-siem-open-source-threat-detection-deployment.md) · [↗ valtersit.com](https://www.valtersit.com/guides/security/wazuh-siem-open-source-threat-detection-deployment/)
 - [Who Created the Dark Web? Onion Routing Explained](security/what-is-the-dark-web.md) · [↗ valtersit.com](https://www.valtersit.com/guides/security/what-is-the-dark-web/)
 - [Why One Source Is Never Enough: How We Decide a Vulnerability Is Fixed](security/Why-One-Source-Is-Never-Enough-How-We-Decide-a-Vulnerability-Is-Fixed.md) · [↗ valtersit.com](https://www.valtersit.com/guides/security/Why-One-Source-Is-Never-Enough-How-We-Decide-a-Vulnerability-Is-Fixed/)
